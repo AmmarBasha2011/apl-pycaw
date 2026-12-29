@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة pycaw للغة APL
 
 مكتبة pycaw للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pycaw`.
